@@ -30,7 +30,11 @@ static class Launcher
             var ps = psType.GetMethod("Create", Type.EmptyTypes).Invoke(null, null);
             psType.GetProperty("Runspace").SetValue(ps, runspace, null);
             psType.GetMethod("AddScript", new[] { typeof(string) }).Invoke(ps, new object[] { script });
-            psType.GetMethod("Invoke", Type.EmptyTypes).Invoke(ps, null);
+            // There is both Invoke() and Invoke<T>(); pick the non-generic one.
+            MethodInfo run = null;
+            foreach (var m in psType.GetMethods())
+                if (m.Name == "Invoke" && !m.IsGenericMethod && m.GetParameters().Length == 0) run = m;
+            run.Invoke(ps, null);
         }
         catch (Exception e)
         {
