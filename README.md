@@ -17,3 +17,5 @@ Download `EliteBinds.cmd` and double-click it. It uses Windows PowerShell. Close
 ## Status
 
 Experimental. Back up your binds and Stream Deck profiles first. Menu locations and conflict mode rules may not be exact.
+
+The EXE file is not signed this will be addressed when Repo is made Public
