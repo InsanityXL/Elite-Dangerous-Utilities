@@ -47,9 +47,3 @@ Close Elite before editing. Edits save to the open file, after a `.bak` copy is 
 - Stream Deck checks cover built-in Hotkey buttons and the mhwlng Elite Dangerous plugin. VoiceAttack buttons and macros are not checked.
 - The VoiceAttack check recognises a limited set of report lines.
 - Menu locations and conflict rules are a best judgement and may not be exact. Some shared binds are intentional.
-
-## Building from source
-
-With Mono's `mcs`, from a folder holding all the source files:
-
-    mcs -target:winexe -out:EliteBinds.exe -r:System.Windows.Forms.dll -win32icon:EliteBinds.ico -resource:EliteBinds.cmd,script -resource:EliteBinds.ico,icon -resource:EliteBinds-banner.png,banner EliteBindsLauncher.cs
