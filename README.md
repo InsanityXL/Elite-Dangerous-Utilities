@@ -1,4 +1,4 @@
-# EliteBinds
+# Elite Dangerous utilities
 
 ![EliteBinds banner](EliteBinds-banner.png)
 
